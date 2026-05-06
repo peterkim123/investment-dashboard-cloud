@@ -1,0 +1,17 @@
+{
+  "name": "investment-dashboard-cloud",
+  "version": "0.1.0",
+  "description": "Vercel backend + PWA for the investment dashboard",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy --prod",
+    "gen-token": "node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\""
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
